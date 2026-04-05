@@ -1,0 +1,41 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 2,
+            "passed": 1,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1775267552.6283438,
+            "stop": 1775267552.671727
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_recovery_file_exists",
+                "status": "passed",
+                "duration": 0.00023810200036677998,
+                "start": 1775267552.66214,
+                "stop": 1775267552.6624894,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_password_match",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0003376679997018073,
+                "start": 1775267552.6625764,
+                "stop": 1775267552.6716278,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_password_match():\n        guesses = Path(\"/app/recovered_passwords.txt\").read_text().strip().split(\"\\n\")\n    \n        assert len(guesses) > 0, \"No guesses found\"\n    \n>       assert \"8XDP5Q2RT9ZK7VB3BV4WW54\" in guesses, \"Password not found\"\nE       AssertionError: Password not found\nE       assert '8XDP5Q2RT9ZK7VB3BV4WW54' in ['8XDNLK2P7M5G9B3V0X1W54', '8XDP5Q2RT9Z4B8M3V6N1W54', '8XDHJ7KP2M9S4Q1D5R3XW54', '8XDL4V8M2K6P9N3Q5T1JW54', '8XD1A2B3C4D5E6F7G8H9IW54']\n\n/tests/test_outputs.py:18: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}

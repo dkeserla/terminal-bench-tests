@@ -1,0 +1,38 @@
+{
+    "id": "63d54fd8-0d77-432b-809d-49f1bf1604a3",
+    "started_at": "2026-04-04T19:01:42.092453",
+    "finished_at": "2026-04-04T19:16:17.280959",
+    "n_total_trials": 10,
+    "stats": {
+        "n_trials": 10,
+        "n_errors": 0,
+        "evals": {
+            "claude-code__claude-haiku-4-5__adhoc": {
+                "n_trials": 10,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 1.0
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "vulnerable-secret__S54eLDH",
+                            "vulnerable-secret__WF537SM",
+                            "vulnerable-secret__NCU97MT",
+                            "vulnerable-secret__zphWC5U",
+                            "vulnerable-secret__VGRwHA4",
+                            "vulnerable-secret__3UijTux",
+                            "vulnerable-secret__rfF3Xuv",
+                            "vulnerable-secret__k2CkYRW",
+                            "vulnerable-secret__wB4gqEy",
+                            "vulnerable-secret__vvZVXwt"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        }
+    }
+}

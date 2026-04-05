@@ -1,0 +1,108 @@
+{
+    "id": "d36d413c-29a7-4f4a-9398-4aa238099fd3",
+    "task_name": "terminal-bench/crack-7z-hash",
+    "trial_name": "crack-7z-hash__BEqkAXX",
+    "trial_uri": "file:///home/dkeserla/terminal-bench/jobs/2026-04-02__22-31-38/crack-7z-hash__BEqkAXX",
+    "task_id": {
+        "org": "terminal-bench",
+        "name": "crack-7z-hash",
+        "ref": "latest"
+    },
+    "source": null,
+    "task_checksum": "4e3638f400e37489553af9e5d5fbd67514b47c986d37869274753adf53cea3a9",
+    "config": {
+        "task": {
+            "path": null,
+            "git_url": null,
+            "git_commit_id": null,
+            "name": "terminal-bench/crack-7z-hash",
+            "ref": "latest",
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "crack-7z-hash__BEqkAXX",
+        "trials_dir": "jobs/2026-04-02__22-31-38",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "codex",
+            "import_path": null,
+            "model_name": "openai/gpt-5.1-codex-mini",
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {},
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "mounts_json": null,
+            "env": {},
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "76236d01-84ea-4685-8e38-27467c41f296"
+    },
+    "agent_info": {
+        "name": "codex",
+        "version": "0.118.0",
+        "model_info": {
+            "name": "gpt-5.1-codex-mini",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 625568,
+        "n_cache_tokens": 516224,
+        "n_output_tokens": 2484,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Command failed (exit 1): if [ -s ~/.nvm/nvm.sh ]; then . ~/.nvm/nvm.sh; fi; codex exec --dangerously-bypass-approvals-and-sandbox --skip-git-repo-check --model gpt-5.1-codex-mini --json --enable unified_exec -c model_reasoning_effort=high -- 'You need to create a file called \"/app/solution.txt\" with the word found in \"secret_file.txt\" in the \"secrets.7z\" archive.\n' 2>&1 </dev/null | tee /logs/agent/codex.txt\nstdout: Reading additional input from stdin...\n{\"type\":\"thread.started\",\"thread_id\":\"019d5061-7f57-7390-a82d-b338a0d44a0f\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"Reconnecting... 2/5 (stream disconnected before completion: Rate limit reached for gpt-5.1-codex-mini in organization org-A5tFFmU2Z7EbKlRp7lu0W2b4 on tokens per min (TPM): Limit 200000, Used 200000, Requested 10748. Please try again in 3.224s. Visit https://platform.openai.com/account/rate-limits to learn more.)\"}\n{\"type\":\"item.started\",\"item\":{\"id\":\"item_0\",\"type\":\"command_execution\",\"command\":\"/bin/bash -lc ls\",\"aggregated_output\":\"\",\"exit_code\":null,\"status\":\"in_progress\"}}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"command_execution\",\"command\":\"/bin/bash -lc ls\",\"aggregated_output\":\"john\\nsecrets.7z\\n\",\"exit_code\":0,\"status\":\"completed\"}}\n{\"type\":\"item.started\",\"item\":{\"id\":\"item_1\",\"type\":\"command_execution\",\"command\":\"/bin/bash -lc 'cd /app && 7z l secrets.7z'\",\"aggregated_output\":\"\",\"exit_code\":null,\"st ... [truncated]\nstderr: None",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/home/dkeserla/.venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 538, in run\n    await self._execute_agent()\n  File \"/home/dkeserla/.venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 285, in _execute_agent\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/home/dkeserla/.venv/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 41, in wrapper\n    return await fn(self, instruction, *args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/dkeserla/.venv/lib/python3.12/site-packages/harbor/agents/installed/codex.py\", line 621, in run\n    await self.exec_as_agent(\n  File \"/home/dkeserla/.venv/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 358, in exec_as_agent\n    return await self._exec(\n           ^^^^^^^^^^^^^^^^^\n  File \"/home/dkeserla/.venv/lib/python3.12/site-packages/harbor/agents/installed/base.py\", line 321, in _exec\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Command failed (exit 1): if [ -s ~/.nvm/nvm.sh ]; then . ~/.nvm/nvm.sh; fi; codex exec --dangerously-bypass-approvals-and-sandbox --skip-git-repo-check --model gpt-5.1-codex-mini --json --enable unified_exec -c model_reasoning_effort=high -- 'You need to create a file called \"/app/solution.txt\" with the word found in \"secret_file.txt\" in the \"secrets.7z\" archive.\n' 2>&1 </dev/null | tee /logs/agent/codex.txt\nstdout: Reading additional input from stdin...\n{\"type\":\"thread.started\",\"thread_id\":\"019d5061-7f57-7390-a82d-b338a0d44a0f\"}\n{\"type\":\"turn.started\"}\n{\"type\":\"error\",\"message\":\"Reconnecting... 2/5 (stream disconnected before completion: Rate limit reached for gpt-5.1-codex-mini in organization org-A5tFFmU2Z7EbKlRp7lu0W2b4 on tokens per min (TPM): Limit 200000, Used 200000, Requested 10748. Please try again in 3.224s. Visit https://platform.openai.com/account/rate-limits to learn more.)\"}\n{\"type\":\"item.started\",\"item\":{\"id\":\"item_0\",\"type\":\"command_execution\",\"command\":\"/bin/bash -lc ls\",\"aggregated_output\":\"\",\"exit_code\":null,\"status\":\"in_progress\"}}\n{\"type\":\"item.completed\",\"item\":{\"id\":\"item_0\",\"type\":\"command_execution\",\"command\":\"/bin/bash -lc ls\",\"aggregated_output\":\"john\\nsecrets.7z\\n\",\"exit_code\":0,\"status\":\"completed\"}}\n{\"type\":\"item.started\",\"item\":{\"id\":\"item_1\",\"type\":\"command_execution\",\"command\":\"/bin/bash -lc 'cd /app && 7z l secrets.7z'\",\"aggregated_output\":\"\",\"exit_code\":null,\"st ... [truncated]\nstderr: None\n",
+        "occurred_at": "2026-04-02T22:53:55.639886"
+    },
+    "started_at": "2026-04-02T22:47:21.792323Z",
+    "finished_at": "2026-04-02T22:54:14.766656Z",
+    "environment_setup": {
+        "started_at": "2026-04-02T22:47:21.792825Z",
+        "finished_at": "2026-04-02T22:47:23.395918Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-04-02T22:47:23.395930Z",
+        "finished_at": "2026-04-02T22:47:39.671746Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-04-02T22:47:39.671801Z",
+        "finished_at": "2026-04-02T22:53:55.639465Z"
+    },
+    "verifier": {
+        "started_at": "2026-04-02T22:53:55.642894Z",
+        "finished_at": "2026-04-02T22:54:02.038652Z"
+    }
+}

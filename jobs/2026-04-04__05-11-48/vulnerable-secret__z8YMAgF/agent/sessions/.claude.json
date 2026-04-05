@@ -1,0 +1,11 @@
+{
+  "firstStartTime": "2026-04-04T05:19:37.287Z",
+  "opusProMigrationComplete": true,
+  "sonnet1m45MigrationComplete": true,
+  "migrationVersion": 11,
+  "userID": "d305cd0cd2ecb1a71c1d22e8a52b4e32c2105955e0384b322ace3a17da59e8ad",
+  "metricsStatusCache": {
+    "enabled": false,
+    "timestamp": 1775280035696
+  }
+}

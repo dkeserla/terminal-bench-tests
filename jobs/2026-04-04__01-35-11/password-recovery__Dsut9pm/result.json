@@ -1,0 +1,103 @@
+{
+    "id": "8a6e9e3d-c4b1-4918-8966-b819c2859dfa",
+    "task_name": "terminal-bench/password-recovery",
+    "trial_name": "password-recovery__Dsut9pm",
+    "trial_uri": "file:///home/dkeserla/terminal-bench/jobs/2026-04-04__01-35-11/password-recovery__Dsut9pm",
+    "task_id": {
+        "org": "terminal-bench",
+        "name": "password-recovery",
+        "ref": "latest"
+    },
+    "source": null,
+    "task_checksum": "778f4c1780170dad8432a3f78f9252c6626118db1babc9fc4e8f68cf0409026a",
+    "config": {
+        "task": {
+            "path": null,
+            "git_url": null,
+            "git_commit_id": null,
+            "name": "terminal-bench/password-recovery",
+            "ref": "latest",
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "password-recovery__Dsut9pm",
+        "trials_dir": "jobs/2026-04-04__01-35-11",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "claude-code",
+            "import_path": null,
+            "model_name": "anthropic/claude-haiku-4-5",
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {},
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "mounts_json": null,
+            "env": {},
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "339e238a-664e-44af-8c48-c6667e9dd370"
+    },
+    "agent_info": {
+        "name": "claude-code",
+        "version": "2.1.92",
+        "model_info": {
+            "name": "claude-haiku-4-5",
+            "provider": "anthropic"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-04-04T01:52:48.311682Z",
+    "finished_at": "2026-04-04T01:54:16.416143Z",
+    "environment_setup": {
+        "started_at": "2026-04-04T01:52:48.312165Z",
+        "finished_at": "2026-04-04T01:53:04.278275Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-04-04T01:53:04.278285Z",
+        "finished_at": "2026-04-04T01:53:37.916228Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-04-04T01:53:37.916280Z",
+        "finished_at": "2026-04-04T01:53:56.109348Z"
+    },
+    "verifier": {
+        "started_at": "2026-04-04T01:53:56.110652Z",
+        "finished_at": "2026-04-04T01:54:03.170723Z"
+    }
+}

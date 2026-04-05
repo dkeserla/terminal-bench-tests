@@ -1,0 +1,40 @@
+{
+    "id": "339e238a-664e-44af-8c48-c6667e9dd370",
+    "started_at": "2026-04-04T01:35:13.626025",
+    "finished_at": "2026-04-04T02:05:01.410280",
+    "n_total_trials": 10,
+    "stats": {
+        "n_trials": 10,
+        "n_errors": 0,
+        "evals": {
+            "claude-code__claude-haiku-4-5__adhoc": {
+                "n_trials": 10,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.1
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "password-recovery__pxnTPUN",
+                            "password-recovery__Zkg4C38",
+                            "password-recovery__APwXWck",
+                            "password-recovery__Dsut9pm",
+                            "password-recovery__5bJWxkv",
+                            "password-recovery__X2CUaAS",
+                            "password-recovery__5qvH5mR",
+                            "password-recovery__Kzx7YEA",
+                            "password-recovery__cofvd4o"
+                        ],
+                        "1.0": [
+                            "password-recovery__9MtJiGi"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        }
+    }
+}

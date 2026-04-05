@@ -1,0 +1,48 @@
+{
+    "id": "20dba1f6-65e5-4b43-a3f8-1f2cf845506f",
+    "started_at": "2026-04-03T22:58:04.853931",
+    "finished_at": "2026-04-04T01:06:54.334687",
+    "n_total_trials": 10,
+    "stats": {
+        "n_trials": 10,
+        "n_errors": 5,
+        "evals": {
+            "codex__gpt-5.1-codex-mini__adhoc": {
+                "n_trials": 10,
+                "n_errors": 5,
+                "metrics": [
+                    {
+                        "mean": 0.3
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "password-recovery__DZbvcss",
+                            "password-recovery__HJNsR8e",
+                            "password-recovery__iiQVRDy",
+                            "password-recovery__NzXMkcf",
+                            "password-recovery__xUuK3kb",
+                            "password-recovery__JJFBz4D",
+                            "password-recovery__SFKtk8n"
+                        ],
+                        "1.0": [
+                            "password-recovery__QZro7ry",
+                            "password-recovery__SPcLTUN",
+                            "password-recovery__PnGRUZS"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "AgentTimeoutError": [
+                        "password-recovery__DZbvcss",
+                        "password-recovery__HJNsR8e",
+                        "password-recovery__NzXMkcf",
+                        "password-recovery__xUuK3kb",
+                        "password-recovery__JJFBz4D"
+                    ]
+                }
+            }
+        }
+    }
+}

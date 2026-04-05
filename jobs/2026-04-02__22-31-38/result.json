@@ -1,0 +1,47 @@
+{
+    "id": "76236d01-84ea-4685-8e38-27467c41f296",
+    "started_at": "2026-04-02T22:31:40.177365",
+    "finished_at": "2026-04-02T23:15:34.529641",
+    "n_total_trials": 10,
+    "stats": {
+        "n_trials": 10,
+        "n_errors": 2,
+        "evals": {
+            "codex__gpt-5.1-codex-mini__adhoc": {
+                "n_trials": 10,
+                "n_errors": 2,
+                "metrics": [
+                    {
+                        "mean": 0.8
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "0.0": [
+                            "crack-7z-hash__YS2Fp6k",
+                            "crack-7z-hash__BEqkAXX"
+                        ],
+                        "1.0": [
+                            "crack-7z-hash__8VHJLZn",
+                            "crack-7z-hash__abRzxdj",
+                            "crack-7z-hash__CN3JY8H",
+                            "crack-7z-hash__kibzcdx",
+                            "crack-7z-hash__89HuphA",
+                            "crack-7z-hash__sv5iMuN",
+                            "crack-7z-hash__UYMjvJr",
+                            "crack-7z-hash__aughbRu"
+                        ]
+                    }
+                },
+                "exception_stats": {
+                    "AgentTimeoutError": [
+                        "crack-7z-hash__YS2Fp6k"
+                    ],
+                    "NonZeroAgentExitCodeError": [
+                        "crack-7z-hash__BEqkAXX"
+                    ]
+                }
+            }
+        }
+    }
+}

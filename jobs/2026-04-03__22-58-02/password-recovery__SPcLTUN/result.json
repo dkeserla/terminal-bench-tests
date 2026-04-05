@@ -1,0 +1,103 @@
+{
+    "id": "b3cce075-3f9a-4d46-8270-7768fe97d009",
+    "task_name": "terminal-bench/password-recovery",
+    "trial_name": "password-recovery__SPcLTUN",
+    "trial_uri": "file:///home/dkeserla/terminal-bench/jobs/2026-04-03__22-58-02/password-recovery__SPcLTUN",
+    "task_id": {
+        "org": "terminal-bench",
+        "name": "password-recovery",
+        "ref": "latest"
+    },
+    "source": null,
+    "task_checksum": "778f4c1780170dad8432a3f78f9252c6626118db1babc9fc4e8f68cf0409026a",
+    "config": {
+        "task": {
+            "path": null,
+            "git_url": null,
+            "git_commit_id": null,
+            "name": "terminal-bench/password-recovery",
+            "ref": "latest",
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "password-recovery__SPcLTUN",
+        "trials_dir": "jobs/2026-04-03__22-58-02",
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "codex",
+            "import_path": null,
+            "model_name": "openai/gpt-5.1-codex-mini",
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "kwargs": {},
+            "env": {}
+        },
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "suppress_override_warnings": false,
+            "mounts_json": null,
+            "env": {},
+            "kwargs": {}
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "job_id": "20dba1f6-65e5-4b43-a3f8-1f2cf845506f"
+    },
+    "agent_info": {
+        "name": "codex",
+        "version": "0.118.0",
+        "model_info": {
+            "name": "gpt-5.1-codex-mini",
+            "provider": "openai"
+        }
+    },
+    "agent_result": {
+        "n_input_tokens": 2955643,
+        "n_cache_tokens": 2199296,
+        "n_output_tokens": 40892,
+        "cost_usd": null,
+        "rollout_details": null,
+        "metadata": null
+    },
+    "verifier_result": {
+        "rewards": {
+            "reward": 1.0
+        }
+    },
+    "exception_info": null,
+    "started_at": "2026-04-03T23:22:05.436720Z",
+    "finished_at": "2026-04-03T23:31:13.486026Z",
+    "environment_setup": {
+        "started_at": "2026-04-03T23:22:05.437173Z",
+        "finished_at": "2026-04-03T23:22:18.928023Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-04-03T23:22:18.928033Z",
+        "finished_at": "2026-04-03T23:22:43.640504Z"
+    },
+    "agent_execution": {
+        "started_at": "2026-04-03T23:22:43.640555Z",
+        "finished_at": "2026-04-03T23:30:51.495773Z"
+    },
+    "verifier": {
+        "started_at": "2026-04-03T23:30:51.502227Z",
+        "finished_at": "2026-04-03T23:30:58.999080Z"
+    }
+}

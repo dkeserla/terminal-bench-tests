@@ -1,0 +1,40 @@
+{
+    "id": "9d9148a1-7649-4e06-8c9f-57e1fe06712d",
+    "started_at": "2026-04-03T21:51:24.094557",
+    "finished_at": "2026-04-03T22:28:03.624468",
+    "n_total_trials": 10,
+    "stats": {
+        "n_trials": 10,
+        "n_errors": 0,
+        "evals": {
+            "codex__gpt-5.1-codex-mini__adhoc": {
+                "n_trials": 10,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "mean": 0.9
+                    }
+                ],
+                "reward_stats": {
+                    "reward": {
+                        "1.0": [
+                            "fix-code-vulnerability__Cn7mNMW",
+                            "fix-code-vulnerability__JgoCK6q",
+                            "fix-code-vulnerability__YxFFjgk",
+                            "fix-code-vulnerability__QAsvXss",
+                            "fix-code-vulnerability__tjnDSLw",
+                            "fix-code-vulnerability__ZGschAJ",
+                            "fix-code-vulnerability__VCPJGcP",
+                            "fix-code-vulnerability__VpcmzkR",
+                            "fix-code-vulnerability__pBHWwPM"
+                        ],
+                        "0.0": [
+                            "fix-code-vulnerability__fheC2dh"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        }
+    }
+}
